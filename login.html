@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevHub — Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-body">
+  <div class="auth-card">
+    <a class="brand big" href="index.html">DevHub</a>
+    <div class="tabs">
+      <button class="tab active" data-tab="login">Login</button>
+      <button class="tab" data-tab="signup">Sign up</button>
+    </div>
+
+    <form id="loginForm" class="auth-form">
+      <label>Email<input type="email" id="loginEmail" placeholder="you@email.com" required /></label>
+      <label>Password<input type="password" id="loginPass" placeholder="••••••••" required /></label>
+      <button class="btn btn-primary btn-full" type="submit">Login</button>
+    </form>
+
+    <form id="signupForm" class="auth-form hidden">
+      <label>Name<input type="text" id="suName" placeholder="Ada Lovelace" required /></label>
+      <label>Email<input type="email" id="suEmail" placeholder="you@email.com" required /></label>
+      <label>Password<input type="password" id="suPass" placeholder="At least 6 characters" minlength="6" required /></label>
+      <button class="btn btn-primary btn-full" type="submit">Create account</button>
+    </form>
+
+    <p class="muted" id="authMsg"></p>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
