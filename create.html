@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevHub — Share a project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="index.html">DevHub</a>
+      <nav class="nav">
+        <a class="nav-link" href="index.html">Explore</a>
+        <a class="nav-link active" href="create.html">Create</a>
+        <a class="nav-link" href="profile.html">Profile</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap narrow">
+    <h2>Share your project</h2>
+    <p class="muted">Show the community what you've built.</p>
+
+    <form id="createForm" class="card form-card">
+      <label>Project title<input type="text" id="pTitle" placeholder="e.g. Weatherly — a weather app" maxlength="80" required /></label>
+      <label>Description<textarea id="pDesc" rows="4" placeholder="What does it do, what tools did you use?" required></textarea></label>
+      <label>Live or repo link<input type="url" id="pLink" placeholder="https://github.com/you/project" required /></label>
+      <label>Cover image URL<input type="url" id="pImage" placeholder="https://… (optional)" /></label>
+      <label>Tags<input type="text" id="pTags" placeholder="react, api, ui (comma separated)" /></label>
+      <button class="btn btn-primary btn-full" type="submit" id="publishBtn">Publish project</button>
+      <p class="msg" id="createMsg"></p>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
